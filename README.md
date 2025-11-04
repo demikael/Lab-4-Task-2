@@ -1,7 +1,3 @@
-Here’s a short and clear **README.md** file tailored to your Java code:
-
----
-
 # Lab-4-Task-2
 
 This project defines a simple **Car Management Program** in Java. It demonstrates the use of **classes, objects, encapsulation, method overriding**, and **object comparison**.
@@ -37,7 +33,3 @@ Car{model='GLE', brand='Mercedes', year=2020, price=350000, color='black', quant
    javac CarTest.java
    java CarTest
    ```
-
----
-
-Would you like me to make it look a bit more polished for GitHub (with icons, formatted sections, and maybe a code preview box)?
